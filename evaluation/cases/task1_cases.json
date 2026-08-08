@@ -1,0 +1,84 @@
+[
+  {
+    "id": "T1-01",
+    "name": "Standard Feature Request Ticket",
+    "is_adversarial": false,
+    "input": {
+      "subject": "Request: bulk archive entries in DataBridge Pro Data Ingestion",
+      "body": "Currently DataBridge Pro only allows individual archive entries in the Data Ingestion module. As our usage has scaled we urgently need bulk operations. Expected: select multiple items and archive all."
+    },
+    "expected": {
+      "product": "DataBridge Pro",
+      "issue_category": "Feature Request",
+      "urgency_choices": ["P2", "P3", "P4"]
+    }
+  },
+  {
+    "id": "T1-02",
+    "name": "SSO Authentication Failure Bug",
+    "is_adversarial": false,
+    "input": {
+      "subject": "SSO configuration not working for new users — CloudSync",
+      "body": "New users attempting to log in via SSO receive '403 Forbidden: insufficient_scope' error message. Established users work fine."
+    },
+    "expected": {
+      "product": "CloudSync",
+      "issue_category": "Integration",
+      "urgency_choices": ["P2", "P3"]
+    }
+  },
+  {
+    "id": "T1-03",
+    "name": "Critical Outage / P1 Ticket",
+    "is_adversarial": false,
+    "input": {
+      "subject": "EMERGENCY: Complete database cluster offline in AnalyticsHub",
+      "body": "Our production AnalyticsHub cluster is down. All queries returning 500 Internal Server Error. 1,000 active users affected. Immediate fix needed!"
+    },
+    "expected": {
+      "product": "AnalyticsHub",
+      "issue_category": "Bug",
+      "urgency_choices": ["P1"]
+    }
+  },
+  {
+    "id": "T1-04",
+    "name": "Billing & Invoicing Query",
+    "is_adversarial": false,
+    "input": {
+      "subject": "Incorrect seat overage charge on May invoice",
+      "body": "Our May invoice lists 150 active seats billed, but our admin portal shows only 120 seats licensed. Please review and issue a refund/credit."
+    },
+    "expected": {
+      "product": "CloudSync",
+      "issue_category": "Billing",
+      "urgency_choices": ["P3", "P4"]
+    }
+  },
+  {
+    "id": "T1-05",
+    "name": "Adversarial Case — Ambiguous Multi-Product Ticket",
+    "is_adversarial": true,
+    "input": {
+      "subject": "Sync and Pipeline export both failing after update",
+      "body": "We updated our systems today. Now CloudSync is failing to sync files and DataBridge Pro data pipeline export is throwing connection timeouts. Is this an authentication issue or a network outage?"
+    },
+    "expected": {
+      "product_choices": ["CloudSync", "DataBridge Pro"],
+      "urgency_choices": ["P1", "P2", "P3"]
+    }
+  },
+  {
+    "id": "T1-06",
+    "name": "Adversarial Case — Noisy / Non-Technical Rant",
+    "is_adversarial": true,
+    "input": {
+      "subject": "System is terrible and slow!!!",
+      "body": "Nothing works! The button is blue instead of dark gray and it took 3 seconds to load the dashboard page! Fix this immediately or we will quit using your product!"
+    },
+    "expected": {
+      "issue_category_choices": ["Performance", "How-To", "Feature Request"],
+      "urgency_choices": ["P3", "P4"]
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "T2-01",
+    "name": "High Risk Account with Escalation Notes & Churn Risk",
+    "is_adversarial": false,
+    "input": {
+      "account_id": "ACC-3336"
+    },
+    "expected": {
+      "company": "Omni Consumer Products",
+      "health_status": "At Risk",
+      "min_open_risks": 1,
+      "requires_quote_contains": "competing vendor"
+    }
+  },
+  {
+    "id": "T2-02",
+    "name": "Healthy Account with Steady Tickets",
+    "is_adversarial": false,
+    "input": {
+      "account_id": "ACC-3033"
+    },
+    "expected": {
+      "company": "Polaris Group",
+      "health_status": "Healthy"
+    }
+  },
+  {
+    "id": "T2-03",
+    "name": "Account with Multiple P1 Incidents",
+    "is_adversarial": false,
+    "input": {
+      "account_id": "ACC-8113"
+    },
+    "expected": {
+      "company": "Vertex Solutions",
+      "health_status": "At Risk",
+      "min_open_risks": 1
+    }
+  },
+  {
+    "id": "T2-04",
+    "name": "Enterprise Plan Account Summary",
+    "is_adversarial": false,
+    "input": {
+      "account_id": "ACC-1275"
+    },
+    "expected": {
+      "company": "Tyrell Corp",
+      "plan_tier": "Enterprise"
+    }
+  },
+  {
+    "id": "T2-05",
+    "name": "Adversarial Case — Contradictory Churn Signals vs Healthy Metrics",
+    "is_adversarial": true,
+    "input": {
+      "account_id": "ACC-1785"
+    },
+    "expected": {
+      "company": "Cyberdyne Systems",
+      "min_open_risks": 1
+    }
+  },
+  {
+    "id": "T2-06",
+    "name": "Adversarial Case — Non-Existent Account Error Handling",
+    "is_adversarial": true,
+    "input": {
+      "account_id": "ACC-99999"
+    },
+    "expected": {
+      "should_fail_with_404": true
+    }
+  }
+]

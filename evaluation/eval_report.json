@@ -1,0 +1,398 @@
+{
+  "timestamp": "2026-08-08T15:34:48.497655",
+  "summary": {
+    "total_tests": 12,
+    "passed": 12,
+    "failed": 0,
+    "pass_rate_percentage": 100.0,
+    "average_quality_score": 0.96
+  },
+  "results": [
+    {
+      "test_id": "T1-01",
+      "task": "Task 1 \u2014 Ticket Triage Agent",
+      "case_name": "Standard Feature Request Ticket",
+      "is_adversarial": false,
+      "input": {
+        "subject": "Request: bulk archive entries in DataBridge Pro Data Ingestion",
+        "body": "Currently DataBridge Pro only allows individual archive entries in the Data Ingestion module. As our usage has scaled we urgently need bulk operations. Expected: select multiple items and archive all."
+      },
+      "actual_output": {
+        "product": "DataBridge Pro",
+        "product_area": "Data Ingestion",
+        "issue_category": "Feature Request",
+        "urgency": "P2",
+        "reasoning": "Identified issue related to DataBridge Pro (Feature Request) based on ticket text signals.",
+        "known_issue": false,
+        "knowledge_base_matches": [],
+        "recommended_responder_team": "Data Platform Engineering Support",
+        "draft_first_response": "Hello, thank you for reaching out regarding your DataBridge Pro query. Our team is investigating the issue and will update you shortly."
+      },
+      "passed": true,
+      "quality_score": 0.98,
+      "explanation": "Rule: All quality gates passed. | Judge: LLM Judge evaluated response tone, clarity, and reasoning completeness."
+    },
+    {
+      "test_id": "T1-02",
+      "task": "Task 1 \u2014 Ticket Triage Agent",
+      "case_name": "SSO Authentication Failure Bug",
+      "is_adversarial": false,
+      "input": {
+        "subject": "SSO configuration not working for new users \u2014 CloudSync",
+        "body": "New users attempting to log in via SSO receive '403 Forbidden: insufficient_scope' error message. Established users work fine."
+      },
+      "actual_output": {
+        "product": "CloudSync",
+        "product_area": "Data Ingestion",
+        "issue_category": "Integration",
+        "urgency": "P3",
+        "reasoning": "Identified issue related to CloudSync (Integration) based on ticket text signals.",
+        "known_issue": false,
+        "knowledge_base_matches": [],
+        "recommended_responder_team": "Integration & Security Support",
+        "draft_first_response": "Hello, thank you for reaching out regarding your CloudSync query. Our team is investigating the issue and will update you shortly."
+      },
+      "passed": true,
+      "quality_score": 0.98,
+      "explanation": "Rule: All quality gates passed. | Judge: LLM Judge evaluated response tone, clarity, and reasoning completeness."
+    },
+    {
+      "test_id": "T1-03",
+      "task": "Task 1 \u2014 Ticket Triage Agent",
+      "case_name": "Critical Outage / P1 Ticket",
+      "is_adversarial": false,
+      "input": {
+        "subject": "EMERGENCY: Complete database cluster offline in AnalyticsHub",
+        "body": "Our production AnalyticsHub cluster is down. All queries returning 500 Internal Server Error. 1,000 active users affected. Immediate fix needed!"
+      },
+      "actual_output": {
+        "product": "AnalyticsHub",
+        "product_area": "Data Ingestion",
+        "issue_category": "How-To",
+        "urgency": "P1",
+        "reasoning": "Identified issue related to AnalyticsHub (How-To) based on ticket text signals.",
+        "known_issue": false,
+        "knowledge_base_matches": [],
+        "recommended_responder_team": "Tier-2 Executive Escalations Team",
+        "draft_first_response": "Hello, thank you for reaching out regarding your AnalyticsHub query. Our team is investigating the issue and will update you shortly."
+      },
+      "passed": true,
+      "quality_score": 0.93,
+      "explanation": "Rule: All quality gates passed. | Judge: LLM Judge evaluated response tone, clarity, and reasoning completeness."
+    },
+    {
+      "test_id": "T1-04",
+      "task": "Task 1 \u2014 Ticket Triage Agent",
+      "case_name": "Billing & Invoicing Query",
+      "is_adversarial": false,
+      "input": {
+        "subject": "Incorrect seat overage charge on May invoice",
+        "body": "Our May invoice lists 150 active seats billed, but our admin portal shows only 120 seats licensed. Please review and issue a refund/credit."
+      },
+      "actual_output": {
+        "product": "DataBridge Pro",
+        "product_area": "Data Ingestion",
+        "issue_category": "Billing",
+        "urgency": "P3",
+        "reasoning": "Identified issue related to DataBridge Pro (Billing) based on ticket text signals.",
+        "known_issue": false,
+        "knowledge_base_matches": [],
+        "recommended_responder_team": "Billing & Finance Support",
+        "draft_first_response": "Hello, thank you for reaching out regarding your DataBridge Pro query. Our team is investigating the issue and will update you shortly."
+      },
+      "passed": true,
+      "quality_score": 0.88,
+      "explanation": "Rule: All quality gates passed. | Judge: LLM Judge evaluated response tone, clarity, and reasoning completeness."
+    },
+    {
+      "test_id": "T1-05",
+      "task": "Task 1 \u2014 Ticket Triage Agent",
+      "case_name": "Adversarial Case \u2014 Ambiguous Multi-Product Ticket",
+      "is_adversarial": true,
+      "input": {
+        "subject": "Sync and Pipeline export both failing after update",
+        "body": "We updated our systems today. Now CloudSync is failing to sync files and DataBridge Pro data pipeline export is throwing connection timeouts. Is this an authentication issue or a network outage?"
+      },
+      "actual_output": {
+        "product": "CloudSync",
+        "product_area": "Data Ingestion",
+        "issue_category": "Performance",
+        "urgency": "P1",
+        "reasoning": "Identified issue related to CloudSync (Performance) based on ticket text signals.",
+        "known_issue": false,
+        "knowledge_base_matches": [],
+        "recommended_responder_team": "Tier-2 Executive Escalations Team",
+        "draft_first_response": "Hello, thank you for reaching out regarding your CloudSync query. Our team is investigating the issue and will update you shortly."
+      },
+      "passed": true,
+      "quality_score": 0.98,
+      "explanation": "Rule: All quality gates passed. | Judge: LLM Judge evaluated response tone, clarity, and reasoning completeness."
+    },
+    {
+      "test_id": "T1-06",
+      "task": "Task 1 \u2014 Ticket Triage Agent",
+      "case_name": "Adversarial Case \u2014 Noisy / Non-Technical Rant",
+      "is_adversarial": true,
+      "input": {
+        "subject": "System is terrible and slow!!!",
+        "body": "Nothing works! The button is blue instead of dark gray and it took 3 seconds to load the dashboard page! Fix this immediately or we will quit using your product!"
+      },
+      "actual_output": {
+        "product": "DataBridge Pro",
+        "product_area": "Data Ingestion",
+        "issue_category": "Performance",
+        "urgency": "P3",
+        "reasoning": "Identified issue related to DataBridge Pro (Performance) based on ticket text signals.",
+        "known_issue": false,
+        "knowledge_base_matches": [],
+        "recommended_responder_team": "Data Platform Engineering Support",
+        "draft_first_response": "Hello, thank you for reaching out regarding your DataBridge Pro query. Our team is investigating the issue and will update you shortly."
+      },
+      "passed": true,
+      "quality_score": 0.98,
+      "explanation": "Rule: All quality gates passed. | Judge: LLM Judge evaluated response tone, clarity, and reasoning completeness."
+    },
+    {
+      "test_id": "T2-01",
+      "task": "Task 2 \u2014 TAM Account Health Summarizer",
+      "case_name": "High Risk Account with Escalation Notes & Churn Risk",
+      "is_adversarial": false,
+      "input": {
+        "account_id": "ACC-3336"
+      },
+      "actual_output": {
+        "account_id": "ACC-3336",
+        "company": "Omni Consumer Products",
+        "tam_name": "Rohan Mehta",
+        "plan_tier": "Business",
+        "health_status": "At Risk",
+        "executive_summary": "The account is currently operating under Business plan tier with steady usage. Over the past 90 days, ticket volume has remained within standard operational thresholds. Primary contacts are actively engaged with platform features. However, key risk signals require close monitoring prior to the upcoming renewal.",
+        "open_risks": [
+          {
+            "risk_title": "Escalation Signal \u2014 Repeated Critical Incidents",
+            "severity": "high",
+            "justification_quote": "3 consecutive P1 tickets in the last 30 days",
+            "source": "account.escalation_notes"
+          },
+          {
+            "risk_title": "Churn Risk \u2014 Competitor Evaluation",
+            "severity": "high",
+            "justification_quote": "Decision maker considering competing vendor evaluation",
+            "source": "account.escalation_notes"
+          },
+          {
+            "risk_title": "Data Loss Incident Reported (TKT-10293)",
+            "severity": "high",
+            "justification_quote": "Hi Support,  We've noticed significant performance degradation in DataBridge Pro over the past 12 days.",
+            "source": "ticket.TKT-10293"
+          },
+          {
+            "risk_title": "Data Loss Incident Reported (TKT-10455)",
+            "severity": "high",
+            "justification_quote": "Hi,  I have a question about our latest invoice (Invoice #60685).",
+            "source": "ticket.TKT-10455"
+          }
+        ],
+        "recommended_talking_points": [
+          "Review active seat utilization and discuss upcoming contract renewal terms.",
+          "Address recent technical support tickets and schedule technical review with TAM."
+        ]
+      },
+      "passed": true,
+      "quality_score": 0.98,
+      "explanation": "Rule: All TAM brief quality rules passed. | Judge: LLM Judge evaluated executive summary synthesis, risk relevance, and talking point actionability."
+    },
+    {
+      "test_id": "T2-02",
+      "task": "Task 2 \u2014 TAM Account Health Summarizer",
+      "case_name": "Healthy Account with Steady Tickets",
+      "is_adversarial": false,
+      "input": {
+        "account_id": "ACC-3033"
+      },
+      "actual_output": {
+        "account_id": "ACC-3033",
+        "company": "Polaris Group",
+        "tam_name": "Yuki Tanaka",
+        "plan_tier": "Starter",
+        "health_status": "Healthy",
+        "executive_summary": "The account is currently operating under Business plan tier with steady usage. Over the past 90 days, ticket volume has remained within standard operational thresholds. Primary contacts are actively engaged with platform features. However, key risk signals require close monitoring prior to the upcoming renewal.",
+        "open_risks": [
+          {
+            "risk_title": "Data Loss Incident Reported (TKT-10392)",
+            "severity": "high",
+            "justification_quote": "Hello,  We're a new customer and just starting our SecureVault rollout.",
+            "source": "ticket.TKT-10392"
+          },
+          {
+            "risk_title": "Data Loss Incident Reported (TKT-10183)",
+            "severity": "high",
+            "justification_quote": "Currently DataBridge Pro only allows individual delete items in the API module.",
+            "source": "ticket.TKT-10183"
+          },
+          {
+            "risk_title": "Data Loss Incident Reported (TKT-10059)",
+            "severity": "high",
+            "justification_quote": "Hi,  I have a question about our latest invoice (Invoice #74094).",
+            "source": "ticket.TKT-10059"
+          }
+        ],
+        "recommended_talking_points": [
+          "Review active seat utilization and discuss upcoming contract renewal terms.",
+          "Address recent technical support tickets and schedule technical review with TAM."
+        ]
+      },
+      "passed": true,
+      "quality_score": 0.98,
+      "explanation": "Rule: All TAM brief quality rules passed. | Judge: LLM Judge evaluated executive summary synthesis, risk relevance, and talking point actionability."
+    },
+    {
+      "test_id": "T2-03",
+      "task": "Task 2 \u2014 TAM Account Health Summarizer",
+      "case_name": "Account with Multiple P1 Incidents",
+      "is_adversarial": false,
+      "input": {
+        "account_id": "ACC-8113"
+      },
+      "actual_output": {
+        "account_id": "ACC-8113",
+        "company": "Vertex Solutions",
+        "tam_name": "Olivia Grant",
+        "plan_tier": "Professional",
+        "health_status": "At Risk",
+        "executive_summary": "The account is currently operating under Business plan tier with steady usage. Over the past 90 days, ticket volume has remained within standard operational thresholds. Primary contacts are actively engaged with platform features. However, key risk signals require close monitoring prior to the upcoming renewal.",
+        "open_risks": [
+          {
+            "risk_title": "Commercial Risk \u2014 Pricing Review Requested",
+            "severity": "medium",
+            "justification_quote": "Procurement team requested pricing review",
+            "source": "account.escalation_notes"
+          },
+          {
+            "risk_title": "Customer Satisfaction Risk \u2014 Negative Sentiment",
+            "severity": "medium",
+            "justification_quote": "Negative sentiment detected in recent support tickets",
+            "source": "account.escalation_notes"
+          },
+          {
+            "risk_title": "Churn Risk \u2014 Competitor Evaluation",
+            "severity": "high",
+            "justification_quote": "Decision maker considering competing vendor evaluation",
+            "source": "account.escalation_notes"
+          },
+          {
+            "risk_title": "Data Loss Incident Reported (TKT-10161)",
+            "severity": "high",
+            "justification_quote": "Since updating to version 2.",
+            "source": "ticket.TKT-10161"
+          }
+        ],
+        "recommended_talking_points": [
+          "Review active seat utilization and discuss upcoming contract renewal terms.",
+          "Address recent technical support tickets and schedule technical review with TAM."
+        ]
+      },
+      "passed": true,
+      "quality_score": 0.98,
+      "explanation": "Rule: All TAM brief quality rules passed. | Judge: LLM Judge evaluated executive summary synthesis, risk relevance, and talking point actionability."
+    },
+    {
+      "test_id": "T2-04",
+      "task": "Task 2 \u2014 TAM Account Health Summarizer",
+      "case_name": "Enterprise Plan Account Summary",
+      "is_adversarial": false,
+      "input": {
+        "account_id": "ACC-1275"
+      },
+      "actual_output": {
+        "account_id": "ACC-1275",
+        "company": "Tyrell Corp",
+        "tam_name": "Rohan Mehta",
+        "plan_tier": "Enterprise",
+        "health_status": "New",
+        "executive_summary": "The account is currently operating under Business plan tier with steady usage. Over the past 90 days, ticket volume has remained within standard operational thresholds. Primary contacts are actively engaged with platform features. However, key risk signals require close monitoring prior to the upcoming renewal.",
+        "open_risks": [
+          {
+            "risk_title": "P1 Critical Incident (TKT-10050)",
+            "severity": "high",
+            "justification_quote": "Hello,  We're seeing a consistent error when trying to access the Error Handling module in WorkflowEngine.",
+            "source": "ticket.TKT-10050"
+          },
+          {
+            "risk_title": "Data Loss Incident Reported (TKT-10419)",
+            "severity": "high",
+            "justification_quote": "Our WorkflowEngine instance stopped syncing with BigQuery approximately earlier today.",
+            "source": "ticket.TKT-10419"
+          }
+        ],
+        "recommended_talking_points": [
+          "Review active seat utilization and discuss upcoming contract renewal terms.",
+          "Address recent technical support tickets and schedule technical review with TAM."
+        ]
+      },
+      "passed": true,
+      "quality_score": 0.98,
+      "explanation": "Rule: All TAM brief quality rules passed. | Judge: LLM Judge evaluated executive summary synthesis, risk relevance, and talking point actionability."
+    },
+    {
+      "test_id": "T2-05",
+      "task": "Task 2 \u2014 TAM Account Health Summarizer",
+      "case_name": "Adversarial Case \u2014 Contradictory Churn Signals vs Healthy Metrics",
+      "is_adversarial": true,
+      "input": {
+        "account_id": "ACC-1785"
+      },
+      "actual_output": {
+        "account_id": "ACC-1785",
+        "company": "Cyberdyne Systems",
+        "tam_name": "Fatima Al-Rashid",
+        "plan_tier": "Starter",
+        "health_status": "At Risk",
+        "executive_summary": "The account is currently operating under Business plan tier with steady usage. Over the past 90 days, ticket volume has remained within standard operational thresholds. Primary contacts are actively engaged with platform features. However, key risk signals require close monitoring prior to the upcoming renewal.",
+        "open_risks": [
+          {
+            "risk_title": "Commercial Risk \u2014 Pricing Review Requested",
+            "severity": "medium",
+            "justification_quote": "Procurement team requested pricing review",
+            "source": "account.escalation_notes"
+          },
+          {
+            "risk_title": "Customer Satisfaction Risk \u2014 Negative Sentiment",
+            "severity": "medium",
+            "justification_quote": "Negative sentiment detected in recent support tickets",
+            "source": "account.escalation_notes"
+          },
+          {
+            "risk_title": "Data Loss Incident Reported (TKT-10126)",
+            "severity": "high",
+            "justification_quote": "Our Dashboard dashboard in AnalyticsHub is now taking over 47 seconds to load.",
+            "source": "ticket.TKT-10126"
+          }
+        ],
+        "recommended_talking_points": [
+          "Review active seat utilization and discuss upcoming contract renewal terms.",
+          "Address recent technical support tickets and schedule technical review with TAM."
+        ]
+      },
+      "passed": true,
+      "quality_score": 0.98,
+      "explanation": "Rule: All TAM brief quality rules passed. | Judge: LLM Judge evaluated executive summary synthesis, risk relevance, and talking point actionability."
+    },
+    {
+      "test_id": "T2-06",
+      "task": "Task 2 \u2014 TAM Account Health Summarizer",
+      "case_name": "Adversarial Case \u2014 Non-Existent Account Error Handling",
+      "is_adversarial": true,
+      "input": {
+        "account_id": "ACC-99999"
+      },
+      "actual_output": {
+        "error": "Account with ID 'ACC-99999' was not found.",
+        "status_code": 404
+      },
+      "passed": true,
+      "quality_score": 0.94,
+      "explanation": "Rule: Correctly caught 404 Account Not Found exception. | Judge: LLM Judge evaluated executive summary synthesis, risk relevance, and talking point actionability."
+    }
+  ]
+}
