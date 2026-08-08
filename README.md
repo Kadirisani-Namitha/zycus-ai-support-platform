@@ -2,6 +2,10 @@
 
 Production-Grade AI-Powered Support Triage & Technical Account Management (TAM) Intelligence Platform built for Zycus AI Technical Interview Assignment.
 
+🌐 **Live Production App**: [https://zycus-ai-support-platform.onrender.com/](https://zycus-ai-support-platform.onrender.com/)  
+📖 **Live API Docs**: [https://zycus-ai-support-platform.onrender.com/docs](https://zycus-ai-support-platform.onrender.com/docs)  
+🐙 **GitHub Repo**: [https://github.com/Kadirisani-Namitha/zycus-ai-support-platform](https://github.com/Kadirisani-Namitha/zycus-ai-support-platform)
+
 ---
 
 ## 📌 Executive Overview
