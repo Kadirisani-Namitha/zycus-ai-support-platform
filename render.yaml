@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: zycus-ai-platform
+    env: python
+    region: singapore
+    plan: free
+    buildCommand: pip install -r requirements.txt && python scripts/build_index.py
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_MODEL
+        value: gpt-4o-mini
+      - key: EMBEDDING_MODEL
+        value: text-embedding-3-small
+      - key: REFERENCE_DATE
+        value: "2026-05-22"
